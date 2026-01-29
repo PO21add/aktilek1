@@ -1,5 +1,3 @@
-day = input()
-if day == "Saturday" or day == "Sunday":
-    print("Weekend")
-else:
-    print("Work")
+n = int(input())
+if n % 3 == 0:
+    print("Да")
