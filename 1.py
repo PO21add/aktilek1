@@ -1,2 +1,5 @@
-for i in range(5,0,-1):
-    print(i,end=" ")
+day = input()
+if day == "Saturday" or day == "Sunday":
+    print("Weekend")
+else:
+    print("Work")
