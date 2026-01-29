@@ -1,5 +1,4 @@
+word = input()
 n = int(input())
-if n > 18:
-    print("Доступ разрешен")
-else:
-    print("Маловат еще")
+for i in range(n):
+    print(word, end=" ")
