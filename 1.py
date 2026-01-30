@@ -1,2 +1,5 @@
-a = input()
-print(f"{a}{a}")
+a = int(input("Введите первое число:"))
+b = int(input("Введите второе число:"))
+c = int(input("Введите третий число:"))
+if a == 7 or b == 7 or c == 7:
+    print("Все ок")
