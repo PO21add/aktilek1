@@ -1,3 +1,2 @@
-a = int(input())
-b = int(input())
-print(a - b)
+name, job = input().split(", ")
+print(f"{name} - это отличный {job}")
