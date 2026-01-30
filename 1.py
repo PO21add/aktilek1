@@ -1,3 +1,5 @@
-word = input()
-if "a" in word:
-    print("Найдена")
+while True:
+    text = input("Ввод:").strip()
+    if text == "стоп":
+        print("Выход из программы")
+        break
