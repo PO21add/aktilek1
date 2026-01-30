@@ -1,4 +1,4 @@
-n = int(input())
-while n >= 0:
-    print(n, end=" ")
-    n -= 1
+a = float(input("Введите первое число:"))
+b = float(input("Введите второе число:"))
+s = (a + b)/ 2
+print(s)
